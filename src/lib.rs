@@ -39,7 +39,6 @@ pub fn total_num_lines_in_folder(path: &str) -> Result<usize, std::io::Error> {
         let file = File::open(curr).expect("open file");
         let reader = BufReader::new(file);
         let num_lines = reader.lines().count();
-        println!("Current File: {}", curr);
         total_lines += num_lines;
     }
 
